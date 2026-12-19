@@ -1,0 +1,14 @@
+# Python environment and cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Private: study guide, speaking notes and recordings stay on this Mac
+STEP_BY_STEP_GUIDE.md
+*speaking-notes*
+*recording-notes*
+*.docx
+*.mp4
+*.mov
+*.m4a
